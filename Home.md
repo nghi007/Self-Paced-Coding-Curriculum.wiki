@@ -11,16 +11,16 @@ Project: You can use an online text editor to write your code: www.jsbin.com
 * [HTML/CSS Review. Watch. (12 mins)](https://www.youtube.com/watch?v=0afZj1G0BIE)
 * [Project 1 (Build this)](http://www.amberweinberg.com/wp-content/uploads/2009/10/sample.jpg)
 
-Part 2: Responsive Web Design Basics
+## Part 2: Responsive Web Design Basics
 * [Responsive Web Design (READ)](http://www.w3schools.com/css/css_rwd_intro.asp)
 * [Media Queries (READ)](http://www.w3schools.com/cssref/css3_pr_mediaquery.asp) Note: Do the “Try it yourself” exercises in each section.
 
-Part 3: Bootstrap Basics
+## Part 3: Bootstrap Basics
 * [Quick Intro (Read & walkthrough)](https://medium.com/@tjoye20/bootstrap-tutorial-quick-introduction-21c101910ab5#.kjvv9c97b)
 * [Tutorial 1 (code along)](http://www.w3schools.com/bootstrap/bootstrap_theme_me.asp)
 * [Tutorial 2 (code along)](http://www.w3schools.com/bootstrap/bootstrap_theme_company.asp)
 
-Part 4: JavaScript Basics
+## Part 4: JavaScript Basics
 * [JavaScript Tutorial](https://www.codecademy.com/learn/learn-javascript)
 * [Intermediate JavaScript Tutorial](https://www.codecademy.com/en/tracks/teachyourself)
 * [JavaScript Exercises (Do 7 from these sections: Functions, Recursions, Conditionals, and HTML DOM)](http://www.w3resource.com/javascript-exercises/)
@@ -33,22 +33,22 @@ PROJECT:
 
 * Note: Google/StackOverflow anything you’re not familiar with.
 
-Part 5: jQuery Basics
+## Part 5: jQuery Basics
 * [jQuery Tutorial](https://www.codecademy.com/en/tracks/jquery)
 * [jQuery Exercises (Do 7 from each section)](http://www.w3resource.com/jquery-exercises/)
 * [JQuery Cheat Sheet](https://oscarotero.com/jquery/)
 
-Part 6: Command Line & Git Basics
+## Part 6: Command Line & Git Basics
 * [Command Line (Unit 1 & 2)](https://www.codecademy.com/learn/learn-the-command-line)
 * [Git](https://www.codecademy.com/learn/learn-git)
 
 ### End of front-end/web development fundamentals.
 
-Part 7: SQL basics
+## Part 7: SQL basics
 * [SQL Tutorial](https://www.codecademy.com/learn/learn-sql)
 * [Exercises (Do 5 from each)](http://www.w3resource.com/sqlite-exercises/)
 
-Part 8: Ruby basics
+## Part 8: Ruby basics
 * [Ruby Tutorial](https://www.codecademy.com/learn/ruby)
 * [Exercises (Do 1-19)](http://prepwork.appacademy.io/coding-test-1/practice-problems/)
 
@@ -56,7 +56,7 @@ Tip: Read solution first. Understand it. Then code it till you can do it without
 
 * [OOP in Ruby (Must Read!)](http://zetcode.com/lang/rubytutorial/oop/)
 
-Part 9: Sinatra Basics(DO ALL)
+## Part 9: Sinatra Basics(DO ALL)
 
 Note: Do this Sinatra tutorial first, to make Rails easier to pick up.
 
@@ -66,7 +66,7 @@ Note: Do this Sinatra tutorial first, to make Rails easier to pick up.
 * [Official Sinatra Guide](http://www.sinatrarb.com/intro)
 * [Sinatra Template I use](https://github.com/tjoye20/sinatra_template)
 
-Part 10: Ruby on Rails Basics
+## Part 10: Ruby on Rails Basics
 * [Rails Tutorial](https://www.codecademy.com/learn/learn-rails)
 * [Intermediate Rails tutorial](https://www.codecademy.com/learn/rails-auth)
 
@@ -80,12 +80,12 @@ Extra Reference:
 * [Standard controller actions](https://www.codecademy.com/articles/standard-controller-actions)
 * [Extra Rails Tutorial](https://www.railstutorial.org/book/beginning)
 
-Part 11: Testing Ruby with Rspec
+## Part 11: Testing Ruby with Rspec
 * [RSpec Intro](http://blog.teamtreehouse.com/an-introduction-to-rspec)
 * [RSpec tutorial](https://semaphoreci.com/community/series/learn-rspec)
 * [RSpec conventions](http://betterspecs.org/)
 
-Part 12: Interview Prep
+## Part 12: Interview Prep
 * [Rails Developer Interview Questions](https://github.com/afeld/rails_interview_questions)
 * [Tech Interview Cheat-sheet](https://gist.github.com/TSiege/cbb0507082bb18ff7e4b)
 * [Coding Interview Tips](https://blog.devmastery.com/how-to-win-the-coding-interview-71ae7102d685#.3zmn76gx4)
